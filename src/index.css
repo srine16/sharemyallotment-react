@@ -1,0 +1,13 @@
+/* ---------- GLOBAL RESET (SAFE VERSION) ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove default body styling */
+body {
+  font-family: "Lato", sans-serif;
+  background-color: white;
+  color: black;
+}
